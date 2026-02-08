@@ -18,4 +18,4 @@ A Salesforce application to track daily expenses, manage monthly budgets, and vi
 - Object_Model.md : Data model documentation
 
 ## Resume Link
-- Can be added in your resume as: [View Project](https://github.com/<your-username>/Expense-Tracker-Salesforce)
+[View Project](https://github.com/<your-username>/Expense-Tracker-Salesforce)
